@@ -1,0 +1,8 @@
+{
+  "name": "bill2docx",
+  "version": "1.0.0",
+  "description": "Convert a New York State bill PDF into a clean, editable Word file.",
+  "type": "module",
+  "bin": { "bill2docx": "./bill2docx.mjs" },
+  "dependencies": { "docx": "^9.0.0" }
+}
